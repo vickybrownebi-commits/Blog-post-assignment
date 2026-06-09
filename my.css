@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding:0;
+    boxbor-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f6f9;
+    padding:40px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#333;
+    font-size:42px;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.blog-card{
+    text-align: center;
+}
+
+.blog-card img{
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+.blog-card{
+    text-align: center;
+}
+
+.blog-card img{
+    display: block;
+    margin: 0 auto;
+}
+
+
+.content{
+    padding:20px;
+}
+
+.content h2{
+    margin-bottom:15px;
+}
+
+.content p{
+    line-height:1.7;
+    margin-bottom:20px;
+    color:#444;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    text-decoration:none;
+    color:#fff;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+/* Theme 1 */
+.theme1{
+    background:#fff4e6;
+}
+
+.theme1 .btn{
+    background:#ff8c42;
+}
+
+.theme1 .btn:hover{
+    background:#e6731f;
+}
+
+/* Theme 2 */
+.theme2{
+    background:#eaf7ff;
+}
+
+.theme2 .btn{
+    background:#2196f3;
+}
+
+.theme2 .btn:hover{
+    background:#0b79d0;
+}
+
+/* Theme 3 */
+.theme3{
+    background:#edfdf0;
+}
+
+.theme3 .btn{
+    background:#28a745;
+}
+
+.theme3 .btn:hover{
+    background:#1e7e34;
+}
+
+/* Theme 4 */
+.theme4{
+    background:#f8edff;
+}
+
+.theme4 .btn{
+    background:#9c27b0;
+}
+
+.theme4 .btn:hover{
+    background:#7b1fa2;
+}
+
+/* Theme 5 */
+.theme5{
+    background:#fff0f3;
+}
+
+.theme5 .btn{
+    background:#e91e63;
+}
+
+.theme5 .btn:hover{
+    background:#c2185b;
+}
